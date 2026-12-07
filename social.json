@@ -126,14 +126,14 @@
     "viewers": 80668
    },
    "202612": {
-    "posts": 8,
-    "likes": 0,
+    "posts": 12,
+    "likes": 423,
     "reach": 0,
-    "shares": 0,
-    "comments": 0,
-    "views": 0,
-    "interactions": 0,
-    "viewers": 0
+    "shares": 191,
+    "comments": 126,
+    "views": 13994,
+    "interactions": 748,
+    "viewers": 8600
    }
   },
   "ig": {
@@ -1134,8 +1134,68 @@
     }
    },
    "202612": {
+    "機動貼文": {
+     "posts": 4,
+     "likes": 318,
+     "reach": 0,
+     "shares": 111,
+     "comments": 116,
+     "views": 10183,
+     "interactions": 551,
+     "viewers": 6306
+    },
+    "客庄生活": {
+     "posts": 1,
+     "likes": 29,
+     "reach": 0,
+     "shares": 39,
+     "comments": 2,
+     "views": 1175,
+     "interactions": 70,
+     "viewers": 695
+    },
+    "語錄系列": {
+     "posts": 1,
+     "likes": 40,
+     "reach": 0,
+     "shares": 4,
+     "comments": 5,
+     "views": 1402,
+     "interactions": 50,
+     "viewers": 841
+    },
+    "社會議題": {
+     "posts": 1,
+     "likes": 16,
+     "reach": 0,
+     "shares": 34,
+     "comments": 1,
+     "views": 389,
+     "interactions": 52,
+     "viewers": 220
+    },
+    "AI主播": {
+     "posts": 1,
+     "likes": 10,
+     "reach": 0,
+     "shares": 0,
+     "comments": 1,
+     "views": 401,
+     "interactions": 10,
+     "viewers": 326
+    },
+    "今天吃什麼": {
+     "posts": 1,
+     "likes": 10,
+     "reach": 0,
+     "shares": 3,
+     "comments": 1,
+     "views": 444,
+     "interactions": 15,
+     "viewers": 212
+    },
     "未分類": {
-     "posts": 8,
+     "posts": 3,
      "likes": 0,
      "reach": 0,
      "shares": 0,
@@ -2131,14 +2191,14 @@
     "viewers": 20022
    },
    "2026-11-28": {
-    "posts": 8,
-    "likes": 932,
+    "posts": 13,
+    "likes": 1355,
     "reach": 0,
-    "shares": 188,
-    "comments": 55,
-    "views": 32528,
-    "interactions": 1241,
-    "viewers": 28061
+    "shares": 379,
+    "comments": 181,
+    "views": 46522,
+    "interactions": 1989,
+    "viewers": 36661
    }
   },
   "ig": {
@@ -2302,6 +2362,32 @@
    "viewers": 0
   },
   {
+   "date": "2026-12-04",
+   "plat": "fb",
+   "topic": "AI主播",
+   "title": "【每日一客語AI主播】✨「116年度客語能力認證」對115年12月1號起勢開放報名！✨ 「哈客網路學院」摎「來上客」 提供客語課程、模擬試題同多元教材😃 𢯭手考生方便自主學習，提升準備个效率 希望民眾多開嘴講客 分客話釘根家庭、校園、職場同社區 促進客話世代傳承😆 #哈客網路學院 #每日一客語AI主播 #逐日一客語 #客家委員會 #客家話好簡單 #hakka #hakkalanguage Reel 哈客網路學院 Hakka e-Learning Center",
+   "likes": 10,
+   "reach": 0,
+   "shares": 0,
+   "comments": 1,
+   "views": 401,
+   "interactions": 10,
+   "viewers": 326
+  },
+  {
+   "date": "2026-12-04",
+   "plat": "fb",
+   "topic": "今天吃什麼",
+   "title": "🍍【今天吃什麼｜豬肺黃梨炒木耳】 說到客家菜，你聽過「四炆四炒」嗎？ 今天共下來做「四炒」之一的「豬肺黃梨炒木耳」！ 客語說的「黃梨」，就是鳳梨 搭配軟嫩豬肺與爽脆木耳一起拌炒 鹹、酸、甜三種滋味，也讓這道菜有了「鹹酸甜」的別稱！ 👉簡單做法 1️⃣ 豬肺清理乾淨、汆燙煮熟後切片，鳳梨與木耳切片 2️⃣ 薑絲下鍋爆香，加入豬肺、鳳梨與木耳拌炒 3️⃣ 加入少許鹽、糖與醋調味 4️⃣ 炒至食材熟透、入味即可起鍋 👇鳳梨入菜，你最喜歡搭配什麼食材？ 🗒️黃梨：鳳梨🗒️ 四縣腔：vongˇ liˇ 海陸腔：vong li 大埔腔：vongˇ liˇ 饒平腔：vong li【vongˋ liˋ】 詔安",
+   "likes": 10,
+   "reach": 0,
+   "shares": 3,
+   "comments": 1,
+   "views": 444,
+   "interactions": 15,
+   "viewers": 212
+  },
+  {
    "date": "2026-12-03",
    "plat": "ig",
    "topic": "機動貼文",
@@ -2341,6 +2427,45 @@
    "viewers": 0
   },
   {
+   "date": "2026-12-03",
+   "plat": "fb",
+   "topic": "機動貼文",
+   "title": "海陸〈螳螂明明不是老虎，為什麼叫老虎哥？〉 客家人幫昆蟲取名字，根本是超強觀察家！ 你猜猜「老虎哥」是誰？答案是：螳螂！ 因為螳螂舉起雙刀的樣子，加上捕食超兇猛，簡直就是昆蟲界的小老虎🐅 那麼問題來了... 🤔「雞油蛄」、「剪刀鉸」、「火焰蟲」又分別是什麼昆蟲呢？ 👉 點開影片，聽范姜淑雲老師為你破解超生動的客家昆蟲命名學！ #名師說典故 #海陸 Reel 客家委員會 Hakka Affairs Council",
+   "likes": 97,
+   "reach": 0,
+   "shares": 12,
+   "comments": 19,
+   "views": 2846,
+   "interactions": 129,
+   "viewers": 2118
+  },
+  {
+   "date": "2026-12-03",
+   "plat": "fb",
+   "topic": "機動貼文",
+   "title": "【自學大擂臺｜基礎級暨初級題庫 得獎公告】 🎉抽獎結果出爐囉！ 恭喜10位中獎哈粉🎉 📌請中獎者於12/10（四）23:59前完成以下兩項領獎手續： 1️.填寫得獎禮品寄送資料表單 🔗https://docs.google.com/forms/d/e/1FAIpQLSfj9lM6p4_7AKmpaozfOiFds76nnwYv4DjwRdp9V9pKRlgLhg/viewform 2️.主動私訊「哈客網路學院」粉專，並提供： ⭕追蹤臉書粉專畫面截圖 📢注意事項 1. 中獎者須於期限內完成表單填寫及私訊追蹤截圖；逾期或資料不完整者，視同放棄領獎資格。 2. 請確認表單中的姓名、電話、郵遞區號及收",
+   "likes": 44,
+   "reach": 0,
+   "shares": 16,
+   "comments": 14,
+   "views": 2256,
+   "interactions": 74,
+   "viewers": 1372
+  },
+  {
+   "date": "2026-12-03",
+   "plat": "fb",
+   "topic": "社會議題",
+   "title": "⚖️ 減重不只是少吃，認識胃繞道手術！ 現代人飲食精緻、久坐少動，肥胖問題日益受到重視 胃繞道手術透過縮小胃容量、改變食物消化路徑 幫助控制食量與體重，也有助改善第二型糖尿病等代謝疾病 不過，術後仍需調整飲食、補充營養並定期追蹤 減重更要兼顧健康！💪 📍繞道手術：繞道手術📍 四縣腔：ngieuˋ to suˋ sud 海陸腔：ngiauˊ to+ shiuˊ sudˋ 大埔腔：ngiau^ toˋ shiuˆ sudˋ 饒平腔：ngiauˋ toˊ shiuˋ sud 詔安腔：ngiauˆ too shiuˆ sudˋ 👇查這句怎麼講！《哈客網路學院》在置頂留言👇 #胃繞道手術 #認識減重 #",
+   "likes": 16,
+   "reach": 0,
+   "shares": 34,
+   "comments": 1,
+   "views": 389,
+   "interactions": 52,
+   "viewers": 220
+  },
+  {
    "date": "2026-12-02",
    "plat": "ig",
    "topic": "語錄系列",
@@ -2352,6 +2477,19 @@
    "views": 388,
    "interactions": 13,
    "viewers": 0
+  },
+  {
+   "date": "2026-12-02",
+   "plat": "fb",
+   "topic": "語錄系列",
+   "title": "🐯【再熟練，也有失手的時候】 「老虎也會啄目睡－－難免」－客家諺語 天天走的路，偶爾也會走過頭 做了好多遍的事，有時也會漏掉一步 連老虎都有打瞌睡的時候 發現錯了就補救，別因一次失手就否定自己。 🗒️老虎也會啄目睡－－難免：老虎也有打瞌睡的時候，比喻再能幹的人也難免會出差錯。🗒️ 四縣腔：lo fuˋ ia voi dugˋ mugˋ soi－－nanˇ mienˊ 海陸腔：loˊ fuˊ rha+ voi+ dug mug shoi+－－nan mienˋ 大埔腔：loˋ fu^ rha+ voiˋ dug^ mug^ shoiˋ－－nanˇ mien+ 饒平腔：loˋ fuˋ rhiaˊ ",
+   "likes": 40,
+   "reach": 0,
+   "shares": 4,
+   "comments": 5,
+   "views": 1402,
+   "interactions": 50,
+   "viewers": 841
   },
   {
    "date": "2026-12-01",
@@ -2391,6 +2529,45 @@
    "views": 811,
    "interactions": 27,
    "viewers": 0
+  },
+  {
+   "date": "2026-12-01",
+   "plat": "fb",
+   "topic": "機動貼文",
+   "title": "【哈客網路學院－哈粉大聲說】📣 ✨謝謝哈粉們陪哈網走過115年✨ 今年哈網推出「上課趣抽好禮」、「自學大擂臺」、「Hakka Go遊戲挑戰賽」，還有每日一客語和AI主播陪大家天天講客～ 你最喜歡哪一個？哪裡還可以做得更好？ 花5分鐘填寫問卷，把你的想法告訴我們，就有機會抽中全家禮物卡100元🎁 📅活動期間 即日起至12月31日(四)止（23:59） （預計於116年1月14日(四)前公告得獎名單） 📌參加方式 1️.點擊問卷連結 2️.完整填寫問卷，並選擇參加抽獎 3️.於抽獎登記區留下有效E-mail並勾選同意個人資料蒐集告知事項，即完成抽獎登記 🔗問卷連結：https://forms.gl",
+   "likes": 95,
+   "reach": 0,
+   "shares": 63,
+   "comments": 68,
+   "views": 2857,
+   "interactions": 228,
+   "viewers": 1157
+  },
+  {
+   "date": "2026-12-01",
+   "plat": "fb",
+   "topic": "機動貼文",
+   "title": "海陸〈你長得好像鹹菜〉 被說像鹹菜？到底是在罵人還是誇人？ 在客家飲食文化中，鹹菜可是超百搭的靈魂食物！ 如果說你像「#鹹菜乾」，那是在形容你又黑又乾瘦（先去旁邊哭😭）； 但如果說你是「#鹹菜型」，那絕對是超讚的稱讚！代表你隨和、好相處，跟誰都能搭得起來🤝 客家話的讚美是不是超有「味緒」？ 快來看看你身邊有沒有鹹菜型的好朋友，標記他/她來看！ #名師說典故 #海陸 Reel 客家委員會 Hakka Affairs Council",
+   "likes": 82,
+   "reach": 0,
+   "shares": 20,
+   "comments": 15,
+   "views": 2224,
+   "interactions": 120,
+   "viewers": 1659
+  },
+  {
+   "date": "2026-12-01",
+   "plat": "fb",
+   "topic": "客庄生活",
+   "title": "🎤 客語小達人集結！總決賽熱鬧登場！ 115年全國中小學客家藝文競賽總決賽12月5日(六)登場！ 從客語歌唱、口說藝術到戲劇表演 孩子們將展現平日學習成果與客語創意 一起為參賽隊伍加油，讓客家文化在舞台上閃耀！🌟 時間:12/5(六)上午8時至下午4時30分 地點：桃園新生學校財團法人新生醫護管理專科學校 👇活動詳情請至【115年全國中小學客家藝文競賽】官網👇 https://school.hakka.gov.tw/Game/ 📍比賽：比賽📍 四縣腔：biˋ soi 海陸腔：biˊ soiˇ 大埔腔：bi^ saiˋ 饒平腔：biˋ soiˋ【bi^ soi^】 詔安腔：bi^ soi^ 👇查",
+   "likes": 29,
+   "reach": 0,
+   "shares": 39,
+   "comments": 2,
+   "views": 1175,
+   "interactions": 70,
+   "viewers": 695
   },
   {
    "date": "2026-11-30",

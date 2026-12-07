@@ -1091,7 +1091,7 @@
     }).join("");
 
   document.getElementById("kpi-note").innerHTML =
-    `依「115年社群行銷KPI設定」,達成率=${D.latestLabel} FB+IG 合計 ÷ 年度目標值(基線 +5%)。` +
+    `依「115年社群行銷KPI設定」,達成率=${D.kpiLabel || D.latestLabel} FB+IG 合計 ÷ 年度目標值(基線 +5%)。` +
     `<br><strong>※ 四項年度 KPI 均已達成,結算至 115 年 10 月底。</strong>自 115 年 11 月 Meta 停用 FB「觸及」,總觸及不再合併計算;11 月起 FB/IG 曝光改分開檢視(FB:瀏覽次數・瀏覽者人數;IG:觸及・瀏覽次數),詳見月報/週報。`;
   document.getElementById("kpi-cards").innerHTML = D.kpi.map(k => {
     const rate = k.current / k.target, ok = rate >= 1;
@@ -1099,12 +1099,12 @@
       <div class="name">${k.name}</div>
       <div class="rate">${(rate * 100).toFixed(1)}%</div>
       <div class="meter"><div class="fill" style="width:${Math.min(100, rate * 100)}%;${ok ? "background:var(--good)" : ""}"></div></div>
-      <div class="meta">${D.latestLabel}成果 ${fmt(k.current)}|年度目標 ${fmt(k.target)}(基線 ${fmt(k.baseline)})</div>
+      <div class="meta">${D.kpiLabel || D.latestLabel}成果 ${fmt(k.current)}|年度目標 ${fmt(k.target)}(基線 ${fmt(k.baseline)})</div>
       ${ok ? '<span class="badge">✓ 已達成</span>' : '<span class="badge" style="color:var(--delta-down)">未達成</span>'}
     </div>`;
   }).join("");
   document.getElementById("t-kpi-table").innerHTML =
-    `<tr><th>指標項目</th><th>KPI基線值</th><th>年度目標(+5%)</th><th>${D.latestLabel}成果</th><th>較基線成長數</th><th>較基線成長率</th><th>KPI達成率</th><th>達成情形</th></tr>` +
+    `<tr><th>指標項目</th><th>KPI基線值</th><th>年度目標(+5%)</th><th>${D.kpiLabel || D.latestLabel}成果</th><th>較基線成長數</th><th>較基線成長率</th><th>KPI達成率</th><th>達成情形</th></tr>` +
     D.kpi.map(k => {
       const g2 = k.current - k.baseline;
       return `<tr><td>${k.name}</td><td>${fmt(k.baseline)}</td><td>${fmt(k.target)}</td><td>${fmt(k.current)}</td>` +
